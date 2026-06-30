@@ -1,0 +1,28 @@
+RIHAB SCHOOL v1.1 - Logiciel local (sans internet)
+==================================================
+
+DEMARRAGE:
+  1. Double-cliquez RIHAB_SCHOOL.exe
+  2. Attendez 5-10 secondes (demarrage du serveur local)
+  3. Connectez-vous: admin / admin123
+
+COMPTES:
+  admin / admin123       (Administrateur Technique)
+  secretaire / secret123 (Secretaire)
+  comptable / compta123  (Comptable)
+
+DONNEES (dossier RIHAB_SCHOOL_Data):
+  rihab_school.db  - Base SQLite
+  uploads/         - Photos etudiants
+  backups/         - Sauvegardes
+  app.log          - Journal (en cas de probleme)
+
+Si la connexion echoue:
+  - Cliquez sur un compte demo dans la page de connexion
+  - Supprimez rihab_school.db pour reinitialiser
+
+Si la fenetre ne s'ouvre pas:
+  - Consultez RIHAB_SCHOOL_Data/app.log
+  - Installez Microsoft Edge WebView2
+
+IMPORTANT: Gardez RIHAB_SCHOOL.exe et RIHAB_SCHOOL_Data au meme endroit.
